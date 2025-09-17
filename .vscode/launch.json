@@ -1,0 +1,45 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Start Java Backend",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "dev.sebinsuresh.employeemanager.EmployeemanagerApplication",
+            "projectName": "employeemanager",
+            "preLaunchTask": "spring-boot-start",
+        },
+        {
+            "name": "Start Angular Frontend",
+            "command": "ng serve",
+            "cwd": "${workspaceFolder}/frontend",
+            "request": "launch",
+            "type": "node-terminal",
+        },
+        {
+            "name": "Java Debugger Attach",
+            "type": "java",
+            "request": "attach",
+            "processId": "${command:PickJavaProcess}",
+        },
+        {
+            "name": "Start .NET Backend",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-dotnet",
+            "program": "${workspaceRoot}/backend-dotnet/EmployeeManager.Api/bin/Debug/net8.0/EmployeeManager.Api.dll",
+            "args": [],
+            "cwd": "${workspaceRoot}/backend-dotnet",
+            "console": "internalConsole",
+        },
+        {
+            "name": ".NET Core Debugger Attach",
+            "type": "coreclr",
+            "request": "attach",
+            "processId": "${command:pickProcess}"
+        },
+    ]
+}

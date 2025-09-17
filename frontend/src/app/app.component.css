@@ -1,0 +1,31 @@
+nav {
+  display: block;
+  height: fit-content;
+  width: 100vw;
+  background-color: gray;
+  padding: 10px;
+}
+
+nav .logo {
+  color: #fafafa;
+  font-size: larger;
+  font-weight: bold;
+}
+
+nav * {
+  margin-right: 20px;
+}
+
+nav a {
+  color: #fafafa;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.employee-container .message {
+  margin-left: 20px;
+}
